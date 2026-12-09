@@ -1,9 +1,9 @@
 import React from 'react'
 
-function AuthLayout({Children}) {
+function AuthLayout({children}) {
   return (
     <div className='min-h-screen bg-muted/50 flex items-center justify-center'>
-        {Children}
+        {children}
     </div>
   )
 }
