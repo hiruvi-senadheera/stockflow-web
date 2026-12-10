@@ -1,6 +1,6 @@
 import React from 'react'
 import Home from './pages/home'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Login from './pages/login'
 
 function App() {
@@ -10,6 +10,7 @@ function App() {
         <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/login" element={<Login/>}/>
+            <Route path="*" element={<Navigate to="/" replace/>}/>
         </Routes>
     </BrowserRouter>
     
