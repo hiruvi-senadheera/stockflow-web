@@ -1,9 +1,11 @@
 import { BarChart3 } from 'lucide-react'
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 
 function SidebarHeader() {
+  const navigate = useNavigate()
   return (
-    <div className='flex gap-3 h-16 items-center px-5 border-b border-border'>
+    <div className='flex gap-3 h-16 items-center px-5 border-b border-border cursor-pointer' onClick={()=>navigate("/")}>
       <div className='flex items-center justify-center rounded-lg size-8 bg-[#e85d31] shadow-sm text-white'>
         <BarChart3 className='size-4' strokeWidth={2.25}/>
       </div>

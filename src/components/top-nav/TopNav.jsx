@@ -9,7 +9,7 @@ function TopNav() {
   return (
     <div className='h-16 w-full bg-background border-b border-border px-6 hover:cursor-pointer m-0 flex items-center justify-between'>
         <div className='font-semibold text-foreground' onClick={()=>navigate("/")}>Stockflow</div>
-        <Button onClick={()=>navigate("/login")}>Login</Button>
+        <Button className="cursor-pointer" onClick={()=>navigate("/login")}>Login</Button>
     </div>
   )
 }
