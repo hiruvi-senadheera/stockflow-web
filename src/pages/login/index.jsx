@@ -65,7 +65,7 @@ function Login() {
                     href="#"
                     className="ml-auto inline-block text-sm underline-offset-4 text-orange-500 font-semibold hover:text-orange-600"
                   >
-                    Forgot your password?
+                    Forgot password?
                   </a>
                 </div>
                 <div className="relative">
