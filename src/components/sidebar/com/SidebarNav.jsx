@@ -4,9 +4,9 @@ import { cn } from "cn";
 function SidebarNavItem({ item }) {
   const { pathname } = useLocation();
 
-  const { badge, icon: Icon, label, to, activePath = [item.to] } = item;
+  const { badge, icon: Icon, label, to, activePaths = [item.to] } = item;
 
-  const isActive = activePath.includes(pathname);
+  const isActive = activePaths.includes(pathname);
 
   return (
     <li>
