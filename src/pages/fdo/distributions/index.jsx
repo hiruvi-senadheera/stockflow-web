@@ -1,9 +1,9 @@
-import DefaultLayout from '@/layouts/DefaultLayout'
+import FDOLayout from '@/layouts/FDOLayout'
 import React from 'react'
 
 function FDODistributions() {
   return (
-    <DefaultLayout>FDODistributions</DefaultLayout>
+    <FDOLayout>FDODistributions</FDOLayout>
   )
 }
 

@@ -1,9 +1,9 @@
-import DefaultLayout from '@/layouts/DefaultLayout'
+import FDOLayout from '@/layouts/FDOLayout'
 import React from 'react'
 
 function FDORunHistory() {
   return (
-    <DefaultLayout>FDORunHistory</DefaultLayout>
+    <FDOLayout>FDORunHistory</FDOLayout>
   )
 }
 

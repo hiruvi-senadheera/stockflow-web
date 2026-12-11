@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import AuthLayout from "@/layouts/AuthLayout";
 import { SidebarHeader } from "@/components/sidebar/com";
 import { Eye, EyeOff } from "lucide-react";
+import { NavLink } from "react-router-dom";
 
 function Login() {
   const [form, setForm] = useState({
@@ -31,12 +32,18 @@ function Login() {
   }
 
   function handleSubmit(event) {
+    event.preventDefault();
     alert(JSON.stringify(form));
   }
 
   return (
     <AuthLayout>
-      <SidebarHeader />
+      <SidebarHeader
+        header={{
+          title: "StockFlow",
+          subtitle: "Inventory Management",
+        }}
+      />
       <Card className="w-full max-w-sm">
         <CardHeader className="text-center">
           <CardTitle className="text-2xl">Login to your account</CardTitle>
@@ -94,6 +101,14 @@ function Login() {
               Login
             </Button>
           </form>
+
+          <p className="mt-6 text-center text-sm text-muted-foreground">
+            New to StockFlow?{" "}
+            <NavLink to="/sign-up" className="font-medium text-orange-500 hover:underline">
+              Sign up
+            </NavLink>
+          </p>
+
         </CardContent>
       </Card>
     </AuthLayout>

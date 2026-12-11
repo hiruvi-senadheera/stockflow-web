@@ -1,9 +1,9 @@
-import DefaultLayout from '@/layouts/DefaultLayout'
+import FDOLayout from '@/layouts/FDOLayout'
 import React from 'react'
 
 function FDOStockRequests() {
   return (
-    <DefaultLayout>FDOStockRequests</DefaultLayout>
+    <FDOLayout>FDOStockRequests</FDOLayout>
   )
 }
 
