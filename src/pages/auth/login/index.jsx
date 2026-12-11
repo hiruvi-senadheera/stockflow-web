@@ -46,9 +46,9 @@ function Login() {
       />
       <Card className="w-full max-w-sm">
         <CardHeader className="text-center">
-          <CardTitle className="text-2xl">Login to your account</CardTitle>
+          <CardTitle className="text-2xl">Login</CardTitle>
           <CardDescription>
-            Enter your email below to login to your account
+            Login to your StockFlow account
           </CardDescription>
         </CardHeader>
         <CardContent>
