@@ -14,14 +14,25 @@ import { Button } from "@/components/ui/button";
 import AuthLayout from "@/layouts/AuthLayout";
 import { SidebarHeader } from "@/components/sidebar/com";
 import { Eye, EyeOff } from "lucide-react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
+import { signInWithPassword } from "@/lib/auth";
+
+const landingPageByRole = {
+  "stock-manager": "/",
+  "fdo": "/fdo/"
+}
 
 function Login() {
+  const navigate = useNavigate();
+
+  const [showPassword, setShowPassword] = useState(false);
+  const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [form, setForm] = useState({
     email: "",
     password: "",
   });
-  const [showPassword, setShowPassword] = useState(false);
+  
 
   function handleChange(event) {
     const { name, value } = event.target;
@@ -29,11 +40,28 @@ function Login() {
       ...currentForm,
       [name]: value,
     }));
+    setError("")
   }
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
-    alert(JSON.stringify(form));
+    setError("")
+    setIsSubmitting(true)
+
+    try{
+      const user = await signInWithPassword(form)
+      const destination = user && landingPageByRole[user.role]
+
+      if(!destination){
+        setError("Invalid email or password.")
+        return
+      }
+      navigate(destination, {replace: true})
+    }catch{
+        setError("Unable to sign in. Please try again.")
+    }finally{
+      setIsSubmitting(false)
+    }
   }
 
   return (
