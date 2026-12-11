@@ -4,7 +4,7 @@ import { sidebarNav } from '@/data/nav'
 
 function Sidebar() {
   return (
-    <div className='w-60 border-r border-border bg-background flex flex-col'>
+    <div className='sticky top-0 h-screen z-40 w-60 border-r border-border bg-background flex flex-col'>
         <SidebarHeader/>
         <SidebarNav items={sidebarNav}/>
         <SidebarProfile/>

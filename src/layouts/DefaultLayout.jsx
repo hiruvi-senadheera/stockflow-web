@@ -9,7 +9,7 @@ function DefaultLayout({children}) {
        
         <div className='flex-1 bg-gray-100'>
             <TopNav/>
-            <div className='p-6'>               
+            <div className='px-30 py-5'>               
                 {children}
             </div>
         </div>
