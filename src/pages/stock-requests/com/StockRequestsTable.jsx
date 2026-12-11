@@ -2,7 +2,11 @@ import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader } from "@/components/ui/card";
-import { pendingStockRequests, stockRequestHistory } from "@/data/mock/stock-requests";
+import {
+  pendingStockRequests,
+  stockRequestHistory,
+} from "@/data/mock/stock-requests";
+//
 
 import PendingRequestsTable from "./pending-request/PendingRequestsTable";
 import RequestHistoryTable from "./request-history/RequestHistoryTable";
@@ -43,7 +47,7 @@ function StockRequestsTable() {
             variant={isPending ? "ghost" : "outline"}
             aria-selected={!isPending}
             className={
-              isPending ? "text-muted-foreground" : "bg-background shadow-sm" 
+              isPending ? "text-muted-foreground" : "bg-background shadow-sm"
             }
             onClick={() => setView("history")}
           >
