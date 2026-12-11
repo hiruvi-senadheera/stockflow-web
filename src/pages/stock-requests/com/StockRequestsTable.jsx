@@ -36,8 +36,6 @@ function StockRequestsTable() {
             </Badge>
           </Button>
 
-          {/* ✍️ YOUR TURN: the second button, "Request History".
-              It is selected when isPending is false, and it sets the view to "history". */}
           <Button
             type="button"
             role="tab"
